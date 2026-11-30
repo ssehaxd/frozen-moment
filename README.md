@@ -1,5 +1,13 @@
 # Frozen Moment
 
+<p>
+  <img src="https://media1.tenor.com/m/MJuA9vE5r4MAAAAC/neko-cat-girl.gif" alt="1" height="120">
+  <strong>.</strong>
+  <img src="https://media1.tenor.com/m/Ww-qk_DdYA0AAAAC/neko-zero.gif" alt="0" height="120">
+  <strong>.</strong>
+  <img src="https://media1.tenor.com/m/Ww-qk_DdYA0AAAAC/neko-zero.gif" alt="0" height="120">
+</p>
+
 A Fabric mod for Minecraft 1.21.11 that stops time the instant you take lethal damage. Fly around the frozen world, see exactly what got you, then let the death play out.
 
 You can't cheat it. When you run `/frozenmoment end`, your character dies right where the fatal hit landed, and the normal Minecraft death screen takes over.
