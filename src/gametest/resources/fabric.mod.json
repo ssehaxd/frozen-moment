@@ -1,0 +1,17 @@
+{
+	"schemaVersion": 1,
+	"id": "frozenmoment-gametest",
+	"version": "1.0.0",
+	"name": "Frozen Moment Game Tests",
+	"description": "Client game tests for Frozen Moment. Development only, not shipped.",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"com.example.frozenmoment.gametest.FrozenMomentClientGameTest"
+		]
+	},
+	"depends": {
+		"frozenmoment": "*",
+		"fabric-client-gametest-api-v1": "*"
+	}
+}

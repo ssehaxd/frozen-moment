@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "com.example.frozenmoment.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"CameraMixin",
+		"GameRendererMixin",
+		"LevelRendererMixin",
+		"MouseHandlerMixin",
+		"ScreenEffectRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

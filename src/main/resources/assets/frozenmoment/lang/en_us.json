@@ -1,0 +1,7 @@
+{
+	"hud.frozenmoment.title": "Time is frozen",
+	"hud.frozenmoment.hint": "/frozenmoment end — Continue",
+	"commands.frozenmoment.end.not_active": "Time is not frozen right now.",
+	"commands.frozenmoment.end.busy": "The frozen moment is already ending.",
+	"commands.frozenmoment.blocked": "Time is frozen. Only /frozenmoment end is available."
+}

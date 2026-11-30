@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "com.example.frozenmoment.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"CommandsMixin",
+		"ServerGamePacketListenerImplMixin",
+		"ServerPlayerMixin",
+		"TickRateManagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"hud.frozenmoment.title": "Время остановлено",
+	"hud.frozenmoment.hint": "/frozenmoment end — Продолжить",
+	"commands.frozenmoment.end.not_active": "Сейчас время не остановлено.",
+	"commands.frozenmoment.end.busy": "Остановка времени уже завершается.",
+	"commands.frozenmoment.blocked": "Время остановлено. Доступна только команда /frozenmoment end."
+}
