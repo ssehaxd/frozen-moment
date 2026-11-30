@@ -1,11 +1,20 @@
-# Frozen Moment
+<h1 align="center">Frozen Moment</h1>
 
-<p>
-  <img src="https://media.tenor.com/MJuA9vE5r4MAAAAi/neko-cat-girl.gif" alt="1" height="100" align="middle">
+<p align="center">
+  <a href="https://github.com/ssehaxd/testmode/releases/latest"><img src="https://img.shields.io/badge/Download-Latest_Release-2563EB?style=flat-square&amp;logo=github" alt="Download the latest release"></a>
+  <a href="#requirements"><img src="https://img.shields.io/badge/Minecraft-1.21.11-2E7D32?style=flat-square" alt="Minecraft Java Edition 1.21.11"></a>
+  <a href="#install-into-your-game"><img src="https://img.shields.io/badge/Loader-Fabric-8A622A?style=flat-square" alt="Fabric Loader installation"></a>
+  <a href="#known-limitations"><img src="https://img.shields.io/badge/Mode-Singleplayer-6D4CB3?style=flat-square" alt="Singleplayer only"></a>
+</p>
+
+<p align="center"><strong>Mod version</strong></p>
+
+<p align="center">
+  <img src="https://media.tenor.com/MJuA9vE5r4MAAAAi/neko-cat-girl.gif" alt="1" width="86" height="200" align="middle">
   <strong>&middot;</strong>
-  <img src="https://media.tenor.com/Ww-qk_DdYA0AAAAi/neko-zero.gif" alt="0" height="100" align="middle">
+  <img src="https://media.tenor.com/Ww-qk_DdYA0AAAAi/neko-zero.gif" alt="0" width="88" height="200" align="middle">
   <strong>&middot;</strong>
-  <img src="https://media.tenor.com/Ww-qk_DdYA0AAAAi/neko-zero.gif" alt="0" height="100" align="middle">
+  <img src="https://media.tenor.com/Ww-qk_DdYA0AAAAi/neko-zero.gif" alt="0" width="88" height="200" align="middle">
 </p>
 
 A Fabric mod for Minecraft 1.21.11 that stops time the instant you take lethal damage. Fly around the frozen world, see exactly what got you, then let the death play out.
